@@ -1,0 +1,25 @@
+### Иван Грунин
+
+SDET / QA Automation Engineer (AI/ML QA), Санкт-Петербург.  
+Занимаюсь автоматизацией тестирования backend-сервисов, API/контрактов, UI и ML/AI-моделей на Python и Java.
+
+*SDET / QA Automation & AI/ML QA Engineer (Python, Java) based in Saint Petersburg.*
+
+#### Стек
+
+- **Языки**: Python, Java, SQL, JavaScript
+- **Автоматизация и тестирование**: pytest, REST Assured, Playwright, Selenium, REST / gRPC, contract testing, Locust, ML model testing
+- **Инфраструктура и данные**: PostgreSQL, Kafka, Docker, GitLab CI, GitHub Actions, Allure
+
+#### Проекты
+
+- [grpc-testing-platform](https://github.com/Grunvan/grpc-testing-platform) — платформа автоматизации тестирования Python gRPC-микросервисов с PostgreSQL, Kafka, Allure, контрактным и нагрузочным тестированием
+- [VKR2025](https://github.com/Grunvan/VKR2025) — система ML-модерации изображений и текстов с отдельным слоем тестирования ML/AI-качества (`pytest`, регрессия метрик, robustness, edge cases)
+- [EcommerceProject](https://github.com/Grunvan/EcommerceProject) — интернет-магазин на Next.js 13 + MongoDB с набором юнит-, API- и Playwright E2E-тестов
+- [booking-api-testing-framework](https://github.com/Grunvan/booking-api-testing-framework) — фреймворк для API-тестирования на `httpx`, `pytest`, Pydantic v2, JSON Schema, Allure и локальном FastAPI-стабе
+- [saucedemo-ui-tests](https://github.com/Grunvan/saucedemo-ui-tests) — UI-тесты для SauceDemo на `pytest`, Playwright, Page Object и Allure
+
+#### Контакты
+
+- Telegram: [@Grunin_IN](https://t.me/Grunin_IN)
+- Email: ivan.grunin.n@gmail.com
