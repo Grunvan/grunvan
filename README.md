@@ -17,6 +17,7 @@ SDET / QA Automation Engineer (AI/ML QA), Санкт-Петербург.
 - [VKR2025](https://github.com/Grunvan/VKR2025) — система ML-модерации изображений и текстов с отдельным слоем тестирования ML/AI-качества (`pytest`, регрессия метрик, robustness, edge cases)
 - [EcommerceProject](https://github.com/Grunvan/EcommerceProject) — интернет-магазин на Next.js 13 + MongoDB с набором юнит-, API- и Playwright E2E-тестов
 - [booking-api-testing-framework](https://github.com/Grunvan/booking-api-testing-framework) — фреймворк для API-тестирования на `httpx`, `pytest`, Pydantic v2, JSON Schema, Allure и локальном FastAPI-стабе
+- [petstore-api-tests-java](https://github.com/Grunvan/petstore-api-tests-java) — многомодульный фреймворк API-тестирования на Java 17, REST Assured, JUnit 5, WireMock и Allure
 - [saucedemo-ui-tests](https://github.com/Grunvan/saucedemo-ui-tests) — UI-тесты для SauceDemo на `pytest`, Playwright, Page Object и Allure
 
 #### Контакты
